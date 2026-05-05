@@ -1,0 +1,33 @@
+.DS_Store
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Django static/media build artifacts
+staticfiles/
+media/
+
+# Environment files
+.env
+.env.*
+
+# Node / React
+node_modules/
+dist/
+build/
+.next/
+*.tsbuildinfo
+
+# IDE / editor
+.idea/
+.vscode/
+
