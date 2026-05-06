@@ -12,6 +12,18 @@ class CategorySerializer(serializers.ModelSerializer):
         fields = "__all__"
 
 
+class CategoryTreeSerializer(serializers.ModelSerializer):
+    children = serializers.SerializerMethodField()
+
+    class Meta:
+        model = Category
+        fields = ("id", "name", "slug", "description", "source_url", "parent", "children")
+
+    def get_children(self, obj):
+        children = obj.sub_categories.all().order_by("name")
+        return CategoryTreeSerializer(children, many=True).data
+
+
 class ProductImageSerializer(serializers.ModelSerializer):
     class Meta:
         model = ProductImage

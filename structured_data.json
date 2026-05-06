@@ -1,0 +1,1924 @@
+{
+    "navigation": [
+        {
+            "title": "Men",
+            "url": "/shop/men",
+            "sub_sections": [
+                {
+                    "title": "Top-wear",
+                    "url": "/men-topwear",
+                    "sub_sections": [
+                        {
+                            "title": "Shirt",
+                            "url": "/men-shirt"
+                        },
+                        {
+                            "title": "T-Shirts",
+                            "url": "/men-tshirts"
+                        },
+                        {
+                            "title": "Casual Shirts",
+                            "url": "/men-casual-shirts"
+                        },
+                        {
+                            "title": "Formal Shirts",
+                            "url": "/men-formal-shirts"
+                        },
+                        {
+                            "title": "Sweatshirts",
+                            "url": "/men-sweatshirts"
+                        },
+                        {
+                            "title": "Sweaters",
+                            "url": "/men-sweaters"
+                        },
+                        {
+                            "title": "Jackets",
+                            "url": "/men-jackets"
+                        },
+                        {
+                            "title": "Blazers & Coats",
+                            "url": "/men-blazers"
+                        },
+                        {
+                            "title": "Suits",
+                            "url": "/men-suits"
+                        },
+                        {
+                            "title": "Rain Jackets",
+                            "url": "/rain-jacket"
+                        }
+                    ]
+                },
+                {
+                    "title": "Indian & Festive Wear",
+                    "url": "/men-ethnic-wear",
+                    "sub_sections": [
+                        {
+                            "title": "Kurtas & Kurta Sets",
+                            "url": "/men-kurtas"
+                        },
+                        {
+                            "title": "Sherwanis",
+                            "url": "/sherwani"
+                        },
+                        {
+                            "title": "Nehru Jackets",
+                            "url": "/nehru-jackets"
+                        },
+                        {
+                            "title": "Dhotis",
+                            "url": "/dhoti"
+                        }
+                    ]
+                },
+                {
+                    "title": "Bottomwear",
+                    "url": "/men-bottomwear",
+                    "sub_sections": [
+                        {
+                            "title": "Jeans",
+                            "url": "/men-jeans"
+                        },
+                        {
+                            "title": "Casual Trousers",
+                            "url": "/men-casual-trousers"
+                        },
+                        {
+                            "title": "Formal Trousers",
+                            "url": "/men-formal-trousers"
+                        },
+                        {
+                            "title": "Shorts",
+                            "url": "/mens-shorts"
+                        },
+                        {
+                            "title": "Track Pants & Joggers",
+                            "url": "/men-trackpants"
+                        }
+                    ]
+                },
+                {
+                    "title": "Innerwear & Sleepwear",
+                    "url": "/men-innerwear",
+                    "sub_sections": [
+                        {
+                            "title": "Briefs & Trunks",
+                            "url": "/men-briefs-and-trunks"
+                        },
+                        {
+                            "title": "Boxers",
+                            "url": "/men-boxers"
+                        },
+                        {
+                            "title": "Vests",
+                            "url": "/men-innerwear-vests"
+                        },
+                        {
+                            "title": "Sleepwear & Loungewear",
+                            "url": "/men-nightwear"
+                        },
+                        {
+                            "title": "Thermals",
+                            "url": "/men-thermals"
+                        }
+                    ]
+                },
+                {
+                    "title": "Plus Size",
+                    "url": "/plus-size-for-men"
+                },
+                {
+                    "title": "Footwear",
+                    "url": "/men-footwear",
+                    "sub_sections": [
+                        {
+                            "title": "Casual Shoes",
+                            "url": "/men-casual-shoes"
+                        },
+                        {
+                            "title": "Sports Shoes",
+                            "url": "/men-sports-shoes"
+                        },
+                        {
+                            "title": "Formal Shoes",
+                            "url": "/men-formal-shoes"
+                        },
+                        {
+                            "title": "Sneakers",
+                            "url": "/men-sneakers"
+                        },
+                        {
+                            "title": "Sandals & Floaters",
+                            "url": "/men-sandals"
+                        },
+                        {
+                            "title": "Flip Flops",
+                            "url": "/men-flip-flops"
+                        },
+                        {
+                            "title": "Socks",
+                            "url": "/men-socks"
+                        }
+                    ]
+                },
+                {
+                    "title": "Personal Care & Grooming",
+                    "url": "/men-personal-care"
+                },
+                {
+                    "title": "Sunglasses & Frames",
+                    "url": "/men-sunglasses"
+                },
+                {
+                    "title": "Watches",
+                    "url": "/mens-watches"
+                },
+                {
+                    "title": "Sports & Active Wear",
+                    "url": "/men-sports-wear",
+                    "sub_sections": [
+                        {
+                            "title": "Sports Shoes",
+                            "url": "/men-sports-shoes"
+                        },
+                        {
+                            "title": "Sports Sandals",
+                            "url": "/men-sports-sandals"
+                        },
+                        {
+                            "title": "Active T-Shirts",
+                            "url": "/men-sports-wear-tshirts"
+                        },
+                        {
+                            "title": "Track Pants & Shorts",
+                            "url": "/men-trackpants-shorts"
+                        },
+                        {
+                            "title": "Tracksuits",
+                            "url": "/men-tracksuits"
+                        },
+                        {
+                            "title": "Jackets & Sweatshirts",
+                            "url": "/men-sports-jackets"
+                        },
+                        {
+                            "title": "Sports Accessories",
+                            "url": "/men-sports-accessories"
+                        },
+                        {
+                            "title": "Swimwear",
+                            "url": "/men-swimwear"
+                        }
+                    ]
+                },
+                {
+                    "title": "Gadgets",
+                    "url": "/gadgets",
+                    "sub_sections": [
+                        {
+                            "title": "Smart Wearables",
+                            "url": "/smart-wearables"
+                        },
+                        {
+                            "title": "Fitness Gadgets",
+                            "url": "/smart-wearables?f=Categories%3AFitness%20Bands"
+                        },
+                        {
+                            "title": "Headphones",
+                            "url": "/headphones"
+                        },
+                        {
+                            "title": "Speakers",
+                            "url": "/speakers"
+                        }
+                    ]
+                },
+                {
+                    "title": "Fashion Accessories",
+                    "url": "/men-accessories",
+                    "sub_sections": [
+                        {
+                            "title": "Wallets",
+                            "url": "/men-wallets"
+                        },
+                        {
+                            "title": "Belts",
+                            "url": "/men-belts"
+                        },
+                        {
+                            "title": "Perfumes & Body Mists",
+                            "url": "/perfumes"
+                        },
+                        {
+                            "title": "Trimmers",
+                            "url": "/trimmer"
+                        },
+                        {
+                            "title": "Deodorants",
+                            "url": "/deodorant"
+                        },
+                        {
+                            "title": "Ties, Cufflinks & Pocket Squares",
+                            "url": "/men-belts-ties"
+                        },
+                        {
+                            "title": "Accessory Gift Sets",
+                            "url": "/men-accessory-gift-set"
+                        },
+                        {
+                            "title": "Caps & Hats",
+                            "url": "/men-caps"
+                        },
+                        {
+                            "title": "Mufflers, Scarves & Gloves",
+                            "url": "/men-gloves-mufflers-scarves"
+                        },
+                        {
+                            "title": "Phone Cases",
+                            "url": "/mobile-phone-cases"
+                        },
+                        {
+                            "title": "Rings & Wristwear",
+                            "url": "/men-jewellery"
+                        },
+                        {
+                            "title": "Helmets",
+                            "url": "/helmets"
+                        }
+                    ]
+                },
+                {
+                    "title": "Bags & Backpacks",
+                    "url": "/men-bags-backpacks"
+                },
+                {
+                    "title": "Luggages & Trolleys",
+                    "url": "/trolley-bags"
+                }
+            ]
+        },
+        {
+            "title": "Women",
+            "url": "/shop/women",
+            "sub_sections": [
+                {
+                    "title": "Indian & Fusion Wear",
+                    "url": "/fusion-wear",
+                    "sub_sections": [
+                        {
+                            "title": "Kurtas & Suits",
+                            "url": "/women-kurtas-kurtis-suits"
+                        },
+                        {
+                            "title": "Kurtis, Tunics & Tops",
+                            "url": "/ethnic-tops"
+                        },
+                        {
+                            "title": "Sarees",
+                            "url": "/saree"
+                        },
+                        {
+                            "title": "Ethnic Wear",
+                            "url": "/women-ethnic-wear"
+                        },
+                        {
+                            "title": "Leggings, Salwars & Churidars",
+                            "url": "/women-ethnic-bottomwear?f=categories%3AChuridar%2CLeggings%2CSalwar"
+                        },
+                        {
+                            "title": "Skirts & Palazzos",
+                            "url": "/skirts-palazzos"
+                        },
+                        {
+                            "title": "Dress Materials",
+                            "url": "/dress-material"
+                        },
+                        {
+                            "title": "Lehenga Cholis",
+                            "url": "/lehenga-choli"
+                        },
+                        {
+                            "title": "Dupattas & Shawls",
+                            "url": "/dupatta-shawl"
+                        },
+                        {
+                            "title": "Jackets",
+                            "url": "/women-jackets"
+                        }
+                    ]
+                },
+                {
+                    "title": "Belts, Scarves & More",
+                    "url": "/women-accessories"
+                },
+                {
+                    "title": "Watches & Wearables",
+                    "url": "/women-watches"
+                },
+                {
+                    "title": "Western Wear",
+                    "url": "/womens-western-wear",
+                    "sub_sections": [
+                        {
+                            "title": "Dresses",
+                            "url": "/dresses?f=Gender%3Amen%20women%2Cwomen"
+                        },
+                        {
+                            "title": "Tops",
+                            "url": "/tops"
+                        },
+                        {
+                            "title": "Tshirts",
+                            "url": "/myntra-fashion-store?f=Categories%3ATshirts%3A%3AGender%3Amen%20women%2Cwomen"
+                        },
+                        {
+                            "title": "Jeans",
+                            "url": "/women-jeans"
+                        },
+                        {
+                            "title": "Trousers & Capris",
+                            "url": "/women-trousers"
+                        },
+                        {
+                            "title": "Shorts & Skirts",
+                            "url": "/women-shorts-skirts"
+                        },
+                        {
+                            "title": "Co-ords",
+                            "url": "/myntra-fashion-store?f=Categories%3AClothing%20Set%2CCo-Ords%3A%3AGender%3Amen%20women%2Cwomen"
+                        },
+                        {
+                            "title": "Playsuits",
+                            "url": "/playsuit?f=Gender%3Amen%20women%2Cwomen"
+                        },
+                        {
+                            "title": "Jumpsuits",
+                            "url": "/jumpsuits?f=Gender%3Amen%20women%2Cwomen"
+                        },
+                        {
+                            "title": "Shrugs",
+                            "url": "/women-shrugs"
+                        },
+                        {
+                            "title": "Sweaters & Sweatshirts",
+                            "url": "/women-sweaters-sweatshirts"
+                        },
+                        {
+                            "title": "Jackets & Coats",
+                            "url": "/women-jackets-coats"
+                        },
+                        {
+                            "title": "Blazers & Waistcoats",
+                            "url": "/women-blazers-waistcoats"
+                        }
+                    ]
+                },
+                {
+                    "title": "Plus Size",
+                    "url": "/plus-size-for-women"
+                },
+                {
+                    "title": "Maternity",
+                    "url": "/myntra-fashion-store?f=Categories%3ACamisoles%2CChuridar%2CDresses%2CHarem%20Pants%2CJeans%2CKurta%20Sets%2CKurtas%2CKurtis%2CLeggings%2CLounge%20Tshirts%2CNightdress%2CPalazzos%2CShirts%2CShrug%2CSkirts%2CTops%2CTrack%20Pants%2CTrousers%2CTshirts%2CTunics%3A%3AGender%3Amen%20women%2Cwomen%3A%3AOccasion%3AMaternity"
+                },
+                {
+                    "title": "Sunglasses & Frames",
+                    "url": "/women-sunglasses"
+                },
+                {
+                    "title": "Footwear",
+                    "url": "/women-footwear",
+                    "sub_sections": [
+                        {
+                            "title": "Flats",
+                            "url": "/flats"
+                        },
+                        {
+                            "title": "Casual Shoes",
+                            "url": "/women-casual-shoes"
+                        },
+                        {
+                            "title": "Heels",
+                            "url": "/women-heels"
+                        },
+                        {
+                            "title": "Boots",
+                            "url": "/women-boots-menu"
+                        },
+                        {
+                            "title": "Sports Shoes & Floaters",
+                            "url": "/women-sports-shoes"
+                        }
+                    ]
+                },
+                {
+                    "title": "Sports & Active Wear",
+                    "url": "/women-sportswear",
+                    "sub_sections": [
+                        {
+                            "title": "Clothing",
+                            "url": "/women-sportswear-clothing"
+                        },
+                        {
+                            "title": "Footwear",
+                            "url": "/women-sports-shoes"
+                        },
+                        {
+                            "title": "Sports Accessories",
+                            "url": "/women-sports-accessories"
+                        },
+                        {
+                            "title": "Sports Equipment",
+                            "url": "/women-sports-equipments"
+                        }
+                    ]
+                },
+                {
+                    "title": "Lingerie & Sleepwear",
+                    "url": "/lingerie-and-loungewear1",
+                    "sub_sections": [
+                        {
+                            "title": "Bra",
+                            "url": "/bra"
+                        },
+                        {
+                            "title": "Briefs",
+                            "url": "/women-briefs"
+                        },
+                        {
+                            "title": "Shapewear",
+                            "url": "/women-clothing-shapewear"
+                        },
+                        {
+                            "title": "Sleepwear & Loungewear",
+                            "url": "/women-loungewear-and-nightwear"
+                        },
+                        {
+                            "title": "Swimwear",
+                            "url": "/women-swimwear"
+                        },
+                        {
+                            "title": "Camisoles & Thermals",
+                            "url": "/camisoles-and-thermals"
+                        }
+                    ]
+                },
+                {
+                    "title": "Beauty & Personal Care",
+                    "url": "/women-personal-care",
+                    "sub_sections": [
+                        {
+                            "title": "Makeup",
+                            "url": "/makeup"
+                        },
+                        {
+                            "title": "Skincare",
+                            "url": "/skin-care?f=gender%3Amen%20women%2Cwomen"
+                        },
+                        {
+                            "title": "Premium Beauty",
+                            "url": "/women-personal-care?f=brand%3ABobbi%20Brown%2CBvlgari%2CCalvin%20Klein%2CClinique%2CDAVIDOFF%2CDermalogica%2CForest%20Essentials%2CKAMA%20AYURVEDA%2CSalvatore%20Ferragamo"
+                        },
+                        {
+                            "title": "Lipsticks",
+                            "url": "/lipstick"
+                        },
+                        {
+                            "title": "Fragrances",
+                            "url": "/women-perfumes"
+                        }
+                    ]
+                },
+                {
+                    "title": "Gadgets",
+                    "url": "/gadgets",
+                    "sub_sections": [
+                        {
+                            "title": "Smart Wearables",
+                            "url": "/smart-wearables"
+                        },
+                        {
+                            "title": "Fitness Gadgets",
+                            "url": "/smart-wearables?f=Categories%3AFitness%20Bands"
+                        },
+                        {
+                            "title": "Headphones",
+                            "url": "/headphones"
+                        },
+                        {
+                            "title": "Speakers",
+                            "url": "/speakers"
+                        }
+                    ]
+                },
+                {
+                    "title": "Jewellery",
+                    "url": "/women-jewellery",
+                    "sub_sections": [
+                        {
+                            "title": "Fashion Jewellery",
+                            "url": "/fashion-jewellery"
+                        },
+                        {
+                            "title": "Fine Jewellery",
+                            "url": "/fine-jewellery"
+                        },
+                        {
+                            "title": "Earrings",
+                            "url": "/earrings"
+                        }
+                    ]
+                },
+                {
+                    "title": "Backpacks",
+                    "url": "/backpacks-for-women"
+                },
+                {
+                    "title": "Handbags, Bags & Wallets",
+                    "url": "/handbags-and-bags"
+                },
+                {
+                    "title": "Luggages & Trolleys",
+                    "url": "/trolley-bags"
+                }
+            ]
+        },
+        {
+            "title": "Kids",
+            "url": "/shop/kids",
+            "sub_sections": [
+                {
+                    "title": "Boys Clothing",
+                    "url": "/boy",
+                    "sub_sections": [
+                        {
+                            "title": "T-Shirts",
+                            "url": "/boy-tshirts"
+                        },
+                        {
+                            "title": "Shirts",
+                            "url": "/boy-shirts"
+                        },
+                        {
+                            "title": "Shorts",
+                            "url": "/boy-shorts"
+                        },
+                        {
+                            "title": "Jeans",
+                            "url": "/boy-jeans"
+                        },
+                        {
+                            "title": "Trousers",
+                            "url": "/boy-trousers"
+                        },
+                        {
+                            "title": "Clothing Sets",
+                            "url": "/boy-clothing-sets"
+                        },
+                        {
+                            "title": "Ethnic Wear",
+                            "url": "/boy-ethnic-wear"
+                        },
+                        {
+                            "title": "Track Pants & Pyjamas",
+                            "url": "/boy-trackpants"
+                        },
+                        {
+                            "title": "Jacket, Sweater & Sweatshirts",
+                            "url": "/boy-winter-wear"
+                        },
+                        {
+                            "title": "Party Wear",
+                            "url": "/boy-party-wear"
+                        },
+                        {
+                            "title": "Innerwear & Thermals",
+                            "url": "/boy-innerwear"
+                        },
+                        {
+                            "title": "Nightwear & Loungewear",
+                            "url": "/boy-nightwear"
+                        },
+                        {
+                            "title": "Value Packs",
+                            "url": "/boy-value-packs"
+                        }
+                    ]
+                },
+                {
+                    "title": "Girls Clothing",
+                    "url": "/girl",
+                    "sub_sections": [
+                        {
+                            "title": "Dresses",
+                            "url": "/girl-dresses"
+                        },
+                        {
+                            "title": "Tops",
+                            "url": "/girl-tops"
+                        },
+                        {
+                            "title": "Tshirts",
+                            "url": "/girl-tshirts"
+                        },
+                        {
+                            "title": "Clothing Sets",
+                            "url": "/girl-clothing-sets"
+                        },
+                        {
+                            "title": "Lehenga choli",
+                            "url": "/girl-lehenga-choli"
+                        },
+                        {
+                            "title": "Kurta Sets",
+                            "url": "/girl-kurta-sets"
+                        },
+                        {
+                            "title": "Party wear",
+                            "url": "/girl-party-wear"
+                        },
+                        {
+                            "title": "Dungarees & Jumpsuits",
+                            "url": "/girl-jumpsuits"
+                        },
+                        {
+                            "title": "Skirts & shorts",
+                            "url": "/girl-skirts-and-shorts"
+                        },
+                        {
+                            "title": "Tights & Leggings",
+                            "url": "/girl-tights-and-leggings"
+                        },
+                        {
+                            "title": "Jeans, Trousers & Capris",
+                            "url": "/girl-bottom-wear"
+                        },
+                        {
+                            "title": "Jacket, Sweater & Sweatshirts",
+                            "url": "/girl-winter-wear"
+                        },
+                        {
+                            "title": "Innerwear & Thermals",
+                            "url": "/girl-innerwear-and-thermals"
+                        },
+                        {
+                            "title": "Nightwear & Loungewear",
+                            "url": "/girl-nightwear"
+                        },
+                        {
+                            "title": "Value Packs",
+                            "url": "/girl-value-packs"
+                        }
+                    ]
+                },
+                {
+                    "title": "Footwear",
+                    "url": "/kids-footwear",
+                    "sub_sections": [
+                        {
+                            "title": "Casual Shoes",
+                            "url": "/kids-footwear?f=Categories%3ACasual%20Shoes&plaEnabled=false"
+                        },
+                        {
+                            "title": "Flipflops",
+                            "url": "/kids-footwear?f=Categories%3AFlip%20Flops&plaEnabled=false"
+                        },
+                        {
+                            "title": "Sports Shoes",
+                            "url": "/kids-footwear?f=Categories%3ASports%20Shoes&plaEnabled=false"
+                        },
+                        {
+                            "title": "Flats",
+                            "url": "/kids-footwear?f=Categories%3AFlats&plaEnabled=false"
+                        },
+                        {
+                            "title": "Sandals",
+                            "url": "/kids-footwear?f=Categories%3ASandals%2CSports%20Sandals&plaEnabled=false"
+                        },
+                        {
+                            "title": "Heels",
+                            "url": "/kids-footwear?f=Categories%3AHeels&plaEnabled=false"
+                        },
+                        {
+                            "title": "School Shoes",
+                            "url": "/school-shoes?plaEnabled=false"
+                        },
+                        {
+                            "title": "Socks",
+                            "url": "/kids?f=Categories%3ABooties%2CSocks&plaEnabled=false"
+                        }
+                    ]
+                },
+                {
+                    "title": "Toys & Games",
+                    "url": "/toys-and-games",
+                    "sub_sections": [
+                        {
+                            "title": "Learning & Development",
+                            "url": "/toys-and-games?f=Categories%3ALearning%20and%20Development%20Toys&plaEnabled=false"
+                        },
+                        {
+                            "title": "Activity Toys",
+                            "url": "/toys-and-games?f=Categories%3AActivity%20Toys%20and%20Games&plaEnabled=false"
+                        },
+                        {
+                            "title": "Soft Toys",
+                            "url": "/toys-and-games?f=Categories%3ASoft%20Toys%20and%20Dolls&plaEnabled=false"
+                        },
+                        {
+                            "title": "Action Figure / Play set",
+                            "url": "/toys-and-games?f=Categories%3AAction%20Figures%20and%20Play%20Set&plaEnabled=false"
+                        }
+                    ]
+                },
+                {
+                    "title": "Infants",
+                    "url": "/inf-tki",
+                    "sub_sections": [
+                        {
+                            "title": "Bodysuits",
+                            "url": "/kids?f=Categories%3ABodysuit&plaEnabled=false"
+                        },
+                        {
+                            "title": "Rompers & Sleepsuits",
+                            "url": "/kids?f=Categories%3ARompers%2CSleepsuit&plaEnabled=false"
+                        },
+                        {
+                            "title": "Clothing Sets",
+                            "url": "/kids?f=Age%3A0M-3M%2C12M-18M%2C18M-24M%2C3M-6M%2C6M-9M%2C9M-12M%2CNewborn%3A%3ACategories%3AClothing%20Set&plaEnabled=false"
+                        },
+                        {
+                            "title": "Tshirts & Tops",
+                            "url": "/kids?f=Age%3A0M-3M%2C12M-18M%2C18M-24M%2C3M-6M%2C6M-9M%2C9M-12M%2CNewborn%3A%3ACategories%3ATops%2CTshirts&plaEnabled=false"
+                        },
+                        {
+                            "title": "Dresses",
+                            "url": "/kids?f=Age%3A0M-3M%2C12M-18M%2C18M-24M%2C3M-6M%2C6M-9M%2C9M-12M%2CNewborn%3A%3ACategories%3ADresses&plaEnabled=false"
+                        },
+                        {
+                            "title": "Bottom wear",
+                            "url": "/kids?f=Age%3A0M-3M%2C12M-18M%2C18M-24M%2C3M-6M%2C6M-9M%2C9M-12M%2CNewborn%3A%3ACategories%3ACapris%2CJeans%2CJeggings%2CLeggings%2CLounge%20Pants%2CLounge%20Shorts%2CPyjamas%2CShorts%2CSkirts%2CTights%2CTrack%20Pants%2CTrousers&plaEnabled=false"
+                        },
+                        {
+                            "title": "Winter Wear",
+                            "url": "/inf-tki?f=Age%3A0M-3M%2C12M-18M%2C18M-24M%2C3M-6M%2C6M-9M%2C9M-12M%2CNewborn%3A%3ACategories%3ABlazers%2CJackets%2CSweaters%2CSweatshirts%2CWaistcoat&plaEnabled=false"
+                        },
+                        {
+                            "title": "Innerwear & Sleepwear",
+                            "url": "/inf-tki?f=Categories%3ABoxers%2CBriefs%2CCamisoles%2CInnerwear%20Vests%2CNight%20suits%2CPyjamas%2CThermal%20Bottoms%2CThermal%20Set%2CThermal%20Tops%2CTrunk&plaEnabled=false"
+                        },
+                        {
+                            "title": "Infant Care",
+                            "url": "/kids?f=Categories%3ABaby%20Apparel%20Gift%20Set%2CBaby%20Care%20Products%2CBaby%20Gear%20%26%20Nursery%2CBibs%2CDiaper%20Bags%2CMittens%2CNapkin%20Set&plaEnabled=false"
+                        }
+                    ]
+                },
+                {
+                    "title": "Home & Bath",
+                    "url": "/kids-home-bath"
+                },
+                {
+                    "title": "Personal Care",
+                    "url": "/kids?f=Categories%3ABaby%20Care%20Products%2CBath%20and%20Body%20Gift%20Set%2CBathroom%20Accessories%2CBody%20Lotion%2CBody%20Oil%2CBody%20Wash%20and%20Scrub%2CDeodorant%2CFace%20Wash%20and%20Cleanser%2CHair%20Brush%20and%20Comb%2CHair%20Oil%2CShampoo%20and%20Conditioner%2CSunscreen%2CTissues%20and%20Wipes%2CToiletry%20Kit&plaEnabled=false"
+                },
+                {
+                    "title": "Kids Accessories",
+                    "url": "/kids-accessories",
+                    "sub_sections": [
+                        {
+                            "title": "Bags & Backpacks",
+                            "url": "/kids?f=Categories%3ABackpacks%2CSchool%20Essentials%2CStationery%2CWater%20Bottle&plaEnabled=false"
+                        },
+                        {
+                            "title": "Watches",
+                            "url": "/kids?f=Categories%3AWatch%20Gift%20Set%2CWatches&plaEnabled=false"
+                        },
+                        {
+                            "title": "Jewellery & Hair accessory",
+                            "url": "/kids?f=Categories%3AHair%20Accessory%2CHair%20Brush%20and%20Comb%2CJewellery%20Set%2CNecklace%20and%20Chains&plaEnabled=false"
+                        },
+                        {
+                            "title": "Sunglasses",
+                            "url": "/kids?f=Categories%3ASunglasses&plaEnabled=false"
+                        },
+                        {
+                            "title": "Masks & Protective Gears",
+                            "url": "/kids?f=Categories%3AOutdoor%20Masks&plaEnabled=false"
+                        },
+                        {
+                            "title": "Caps & Hats",
+                            "url": "/kids?f=Categories%3ACaps%2CHat&plaEnabled=false"
+                        }
+                    ]
+                },
+                {
+                    "title": "Brands",
+                    "url": "/kids",
+                    "sub_sections": [
+                        {
+                            "title": "H&M",
+                            "url": "/kids?f=Brand%3AH%26M&plaEnabled=false"
+                        },
+                        {
+                            "title": "Max Kids",
+                            "url": "/kids?f=Brand%3Amax&plaEnabled=false"
+                        },
+                        {
+                            "title": "Pantaloons",
+                            "url": "/kids?f=Brand%3AAKKRITI%20BY%20PANTALOONS%2CAjile%20by%20Pantaloons%2CCHALK%20by%20Pantaloons%2CChirpie%20Pie%20by%20Pantaloons%2CPOPPERS%20by%20Pantaloons%2CPantaloons%20Baby%2CPantaloons%20Junior%2Cindus%20route%20by%20Pantaloons&plaEnabled=false"
+                        },
+                        {
+                            "title": "United Colors Of Benetton Kids",
+                            "url": "/kids?f=Brand%3AUnited%20Colors%20of%20Benetton&plaEnabled=false"
+                        },
+                        {
+                            "title": "YK",
+                            "url": "/kids?f=Brand%3AYK%2CYK%20Basics%2CYK%20Disney%2CYK%20Justice%20League%2CYK%20Marvel%2CYK%20Organic%2CYK%20Star%20Wars&plaEnabled=false"
+                        },
+                        {
+                            "title": "U.S. Polo Assn. Kids",
+                            "url": "/kids?f=Brand%3AU.S.%20Polo%20Assn.%2CU.S.%20Polo%20Assn.%20Kids&plaEnabled=false"
+                        },
+                        {
+                            "title": "Mothercare",
+                            "url": "/kids?f=Brand%3Amothercare&plaEnabled=false"
+                        },
+                        {
+                            "title": "HRX",
+                            "url": "/kids?f=Brand%3AHRX%20by%20Hrithik%20Roshan&plaEnabled=false"
+                        }
+                    ]
+                },
+                {
+                    "title": "Age",
+                    "url": "/kids?sort=age",
+                    "sub_sections": [
+                        {
+                            "title": "New Born",
+                            "url": "/inf-tki?f=Age%3A0M-3M%2CNewborn&plaEnabled=false"
+                        },
+                        {
+                            "title": "0-2 years",
+                            "url": "/kids?f=Age%3A0M-3M%2C12M-18M%2C18M-24M%2C3M-6M%2C6M-9M%2C9M-12M%2CNewborn&plaEnabled=false"
+                        },
+                        {
+                            "title": "2-4Y",
+                            "url": "/kids?f=Age%3A2Y-4Y&plaEnabled=false"
+                        },
+                        {
+                            "title": "4-6Y",
+                            "url": "/kids?f=Age%3A4Y-6Y&plaEnabled=false"
+                        },
+                        {
+                            "title": "6-8Y",
+                            "url": "/kids?f=Age%3A6Y-8Y&plaEnabled=false"
+                        },
+                        {
+                            "title": "8-10Y",
+                            "url": "/kids?f=Age%3A8Y-10Y&plaEnabled=false"
+                        },
+                        {
+                            "title": "10-12Y",
+                            "url": "/kids?f=Age%3A10Y-12Y&plaEnabled=false"
+                        },
+                        {
+                            "title": "12-14Y",
+                            "url": "/kids?f=Age%3A12Y-14Y&plaEnabled=false"
+                        },
+                        {
+                            "title": "14Y+",
+                            "url": "/kids?f=Age%3A14Y%2B&plaEnabled=false"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Home",
+            "url": "/shop/home-living",
+            "sub_sections": [
+                {
+                    "title": "Bed Linen & Furnishing",
+                    "url": "/bedding",
+                    "sub_sections": [
+                        {
+                            "title": "Bed Runners",
+                            "url": "/home-furnishing?f=Categories%3ARunners%3A%3AType%3ABed"
+                        },
+                        {
+                            "title": "Mattress Protectors",
+                            "url": "/home-furnishing-menu?f=Categories%3AMattress%20Protector"
+                        },
+                        {
+                            "title": "Bedsheets",
+                            "url": "/bedsheets"
+                        },
+                        {
+                            "title": "Bedding Sets",
+                            "url": "/bedding-sets"
+                        },
+                        {
+                            "title": "Blankets, Quilts & Dohars",
+                            "url": "/blankets-quilts-and-dohars"
+                        },
+                        {
+                            "title": "Pillows & Pillow Covers",
+                            "url": "/pillows"
+                        },
+                        {
+                            "title": "Bed Covers",
+                            "url": "/bed-covers"
+                        },
+                        {
+                            "title": "Diwan Sets",
+                            "url": "https://www.myntra.com/diwan-set?src=bc"
+                        },
+                        {
+                            "title": "Chair Pads & Covers",
+                            "url": "https://www.myntra.com/home-furnishing?f=Categories%3AChair%20Cover%2CChair%20Pads"
+                        },
+                        {
+                            "title": "Sofa Covers",
+                            "url": "https://www.myntra.com/sofa-covers"
+                        }
+                    ]
+                },
+                {
+                    "title": "Flooring",
+                    "url": "/flooring",
+                    "sub_sections": [
+                        {
+                            "title": "Floor Runners",
+                            "url": "/home-furnishing?f=Categories%3ARunners%3A%3AType%3AFloor"
+                        },
+                        {
+                            "title": "Carpets",
+                            "url": "/carpets"
+                        },
+                        {
+                            "title": "Floor Mats & Dhurries",
+                            "url": "/floor-mats-dhurries"
+                        },
+                        {
+                            "title": "Door Mats",
+                            "url": "/doormats"
+                        }
+                    ]
+                },
+                {
+                    "title": "Bath",
+                    "url": "/home-furnishing-menu?f=Categories%3ABath%20Robe%2CBath%20Rugs%2CBath%20Towels%2CBathroom%20Accessories%2CBeach%20Towels%2CFace%20Towels%2CHand%20Towels%2CShower%20Curtains%2CTowel%20Set",
+                    "sub_sections": [
+                        {
+                            "title": "Bath Towels",
+                            "url": "/towels"
+                        },
+                        {
+                            "title": "Hand & Face Towels",
+                            "url": "/hand-towels"
+                        },
+                        {
+                            "title": "Beach Towels",
+                            "url": "/beach-towels"
+                        },
+                        {
+                            "title": "Towels Set",
+                            "url": "/towel-set"
+                        },
+                        {
+                            "title": "Bath Rugs",
+                            "url": "/bath-rugs"
+                        },
+                        {
+                            "title": "Bath Robes",
+                            "url": "/bath-robes"
+                        },
+                        {
+                            "title": "Bathroom Accessories",
+                            "url": "/bathroom-accessories"
+                        },
+                        {
+                            "title": "Shower Curtains",
+                            "url": "/home-furnishing-menu?f=Categories%3AShower%20Curtains"
+                        }
+                    ]
+                },
+                {
+                    "title": "Lamps & Lighting",
+                    "url": "/lightsnlamps",
+                    "sub_sections": [
+                        {
+                            "title": "Floor Lamps",
+                            "url": "/floorlamp"
+                        },
+                        {
+                            "title": "Ceiling Lamps",
+                            "url": "/ceilinglamp"
+                        },
+                        {
+                            "title": "Table Lamps",
+                            "url": "/tablelamp"
+                        },
+                        {
+                            "title": "Wall Lamps",
+                            "url": "/walllamp"
+                        },
+                        {
+                            "title": "Outdoor Lamps",
+                            "url": "/outdoorlamp"
+                        },
+                        {
+                            "title": "String Lights",
+                            "url": "/stringlight"
+                        }
+                    ]
+                },
+                {
+                    "title": "Home D\u00e9cor",
+                    "url": "/home-furnishing?f=Categories%3AAir%20Freshener%2CAroma%20Oils%2CArtificial%20Flowers%20and%20Plants%2CBins%2CCandle%20Holders%2CCandles%2CCeiling%20Lamps%2CClocks%2CDecals%20and%20Stickers%2CDecorative%20Bowls%2CDecorative%20Magnets%2CFestive%20Decor%2CFloor%20Lamps%2CFountains%2CGarden%20Accessories%2CHandheld%20Air%20Fresheners%2CHome%20Fragrance%20Set%2CHome%20Fragrances%2CKey%20Holders%2CLaptop%20Table%2CMirrors%2COutdoor%20Lamps%2CPhoto%20Albums%2CPhoto%20Frames%2CPlanters%2CPooja%20Essentials%2CPotpourri%2CShowpieces%2CString%20Lights%2CVase%20Fillers%2CVases%2CWall%20Art%2CWall%20Decor%2CWall%20Lamps%2CWall%20Shelves%2CWater%20Bottle%2CWindchimes",
+                    "sub_sections": [
+                        {
+                            "title": "Plants & Planters",
+                            "url": "/home-furnishing?f=Categories%3AArtificial%20Flowers%20and%20Plants%2CGarden%20Accessories%2CPlanters"
+                        },
+                        {
+                            "title": "Aromas & Candles",
+                            "url": "/aroma-oil-diffusers-aroma-oils-air-freshener-handheld-air-fresheners-home-fragrances-home-fragrance-set-candles"
+                        },
+                        {
+                            "title": "Clocks",
+                            "url": "/clocks"
+                        },
+                        {
+                            "title": "Mirrors",
+                            "url": "/mirrors"
+                        },
+                        {
+                            "title": "Wall D\u00e9cor",
+                            "url": "/decorhome?f=Categories%3ADecals%20and%20Stickers%2CKey%20Holders%2CPhoto%20Frames%2CWall%20Art%2CWall%20Decor%2CWindchimes"
+                        },
+                        {
+                            "title": "Festive Decor",
+                            "url": "/home-furnishing?f=Categories%3AFestive%20Decor"
+                        },
+                        {
+                            "title": "Pooja Essentials",
+                            "url": "/home-furnishing?f=Categories%3AFestive%20Decor%2CPooja%20Essentials"
+                        },
+                        {
+                            "title": "Wall Shelves",
+                            "url": "/wall-shelves"
+                        },
+                        {
+                            "title": "Fountains",
+                            "url": "/fountains"
+                        },
+                        {
+                            "title": "Showpieces & Vases",
+                            "url": "/home-decor-showpieces-vases"
+                        },
+                        {
+                            "title": "Ottoman",
+                            "url": "/ottoman"
+                        }
+                    ]
+                },
+                {
+                    "title": "Cushions & Cushion Covers",
+                    "url": "/cushion-and-cushion-covers"
+                },
+                {
+                    "title": "Curtains",
+                    "url": "/curtains"
+                },
+                {
+                    "title": "Furniture",
+                    "url": "/furniture"
+                },
+                {
+                    "title": "Home Gift Sets",
+                    "url": "/homegiftsets"
+                },
+                {
+                    "title": "Kitchen & Table",
+                    "url": "/home-furnishing?f=Categories%3AAppliance%20covers%2CAprons%2CBakeware%2CBar%20Accessories%2CBar%20and%20Drinkware%2CCoasters%2CCookware%2CCups%20and%20Mugs%2CCutlery%2CDining%20Essentials%2CDinnerware%2CKitchen%20Gloves%2CKitchen%20Linen%20Sets%2CKitchen%20Storage%2CKitchen%20Tools%2CKitchen%20Towels%2COven%20Glove%2CServeware%2CTable%20Cloth%2CTable%20Covers%2CTable%20Linen%20Sets%2CTable%20Napkins%2CTable%20Placemats%2CTowel%20Set%2CTrays%2CWater%20Bottle",
+                    "sub_sections": [
+                        {
+                            "title": "Table Runners",
+                            "url": "/home-furnishing?f=Categories%3ARunners%3A%3AType%3ATable"
+                        },
+                        {
+                            "title": "Dinnerware & Serveware",
+                            "url": "/home-furnishing?f=Categories%3ACutlery%2CDining%20Essentials%2CDinnerware%2CServeware%2CTrays%2CWater%20Bottle"
+                        },
+                        {
+                            "title": "Cups and Mugs",
+                            "url": "/cups-and-mugs"
+                        },
+                        {
+                            "title": "Bakeware & Cookware",
+                            "url": "/bakeware-cookware"
+                        },
+                        {
+                            "title": "Kitchen Storage & Tools",
+                            "url": "/kitchen-storage-kitchen-tools"
+                        },
+                        {
+                            "title": "Bar & Drinkware",
+                            "url": "/bar-and-drinkware-bar-accessories"
+                        },
+                        {
+                            "title": "Table Covers & Furnishings",
+                            "url": "/runners-table-placemats-table-cloth-table-covers-table-napkins-table-mat-oven-glove-aprons-kitchen-linen-sets-kitchen-gloves-table-linen-sets-napkin-set"
+                        }
+                    ]
+                },
+                {
+                    "title": "Storage",
+                    "url": "/home-furnishing-menu?f=Categories%3ABins%2CHanger%2CHooks%20and%20Holders%2CLaundry%20Bag%2COrganisers",
+                    "sub_sections": [
+                        {
+                            "title": "Bins",
+                            "url": "/home-furnishing?f=Categories%3ABins"
+                        },
+                        {
+                            "title": "Hangers",
+                            "url": "/home-furnishing?f=Categories%3AHanger"
+                        },
+                        {
+                            "title": "Organisers",
+                            "url": "/organisers"
+                        },
+                        {
+                            "title": "Hooks & Holders",
+                            "url": "/hooks-and-holders"
+                        },
+                        {
+                            "title": "Laundry Bags",
+                            "url": "/laundry-bag?src=bc"
+                        }
+                    ]
+                },
+                {
+                    "title": "Brands",
+                    "url": "/home-furnishing",
+                    "sub_sections": [
+                        {
+                            "title": "H&M",
+                            "url": "/home-furnishing?f=Brand%3AH%26M"
+                        },
+                        {
+                            "title": "Marks & Spencer",
+                            "url": "/home-furnishing?f=Brand%3AMarks%20%26%20Spencer"
+                        },
+                        {
+                            "title": "Home Centre",
+                            "url": "/home-centre"
+                        },
+                        {
+                            "title": "Spaces",
+                            "url": "/spaces"
+                        },
+                        {
+                            "title": "D'Decor",
+                            "url": "/ddecor"
+                        },
+                        {
+                            "title": "Story@Home",
+                            "url": "/story-at-home"
+                        },
+                        {
+                            "title": "Pure Home & Living",
+                            "url": "/pure-home-and-living"
+                        },
+                        {
+                            "title": "Swayam",
+                            "url": "/swayam"
+                        },
+                        {
+                            "title": "Raymond Home",
+                            "url": "/raymond-home"
+                        },
+                        {
+                            "title": "Maspar",
+                            "url": "/maspar"
+                        },
+                        {
+                            "title": "My Trident",
+                            "url": "/home-furnishing?f=Brand%3AMYTRIDENT"
+                        },
+                        {
+                            "title": "Cortina",
+                            "url": "/cortina"
+                        },
+                        {
+                            "title": "Random",
+                            "url": "/random"
+                        },
+                        {
+                            "title": "Ellementry",
+                            "url": "/home-furnishing-menu?f=Brand%3Aellementry&plaEnabled=false"
+                        },
+                        {
+                            "title": "ROMEE",
+                            "url": "/romee?sort=popularity"
+                        },
+                        {
+                            "title": "SEJ by Nisha Gupta",
+                            "url": "/sej-by-nisha-gupta"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Beauty",
+            "url": "/personal-care",
+            "sub_sections": [
+                {
+                    "title": "Makeup",
+                    "url": "/makeup",
+                    "sub_sections": [
+                        {
+                            "title": "Lipstick",
+                            "url": "/lipstick"
+                        },
+                        {
+                            "title": "Lip Gloss",
+                            "url": "/lip-gloss"
+                        },
+                        {
+                            "title": "Lip Liner",
+                            "url": "/lip-liner"
+                        },
+                        {
+                            "title": "Mascara",
+                            "url": "/mascara"
+                        },
+                        {
+                            "title": "Eyeliner",
+                            "url": "/eyeliner"
+                        },
+                        {
+                            "title": "Kajal",
+                            "url": "/kajal"
+                        },
+                        {
+                            "title": "Eyeshadow",
+                            "url": "/eyeshadow"
+                        },
+                        {
+                            "title": "Foundation",
+                            "url": "/foundation"
+                        },
+                        {
+                            "title": "Primer",
+                            "url": "/primer"
+                        },
+                        {
+                            "title": "Concealer",
+                            "url": "/concealer"
+                        },
+                        {
+                            "title": "Compact",
+                            "url": "/compact"
+                        },
+                        {
+                            "title": "Nail Polish",
+                            "url": "/nail-polish"
+                        }
+                    ]
+                },
+                {
+                    "title": "Skincare, Bath & Body",
+                    "url": "/beauty-page-skincare-bath-body",
+                    "sub_sections": [
+                        {
+                            "title": "Face Moisturiser",
+                            "url": "/face-moisturisers"
+                        },
+                        {
+                            "title": "Cleanser",
+                            "url": "/cleanser"
+                        },
+                        {
+                            "title": "Masks & Peel",
+                            "url": "/mask-and-peel"
+                        },
+                        {
+                            "title": "Sunscreen",
+                            "url": "/sunscreen"
+                        },
+                        {
+                            "title": "Serum",
+                            "url": "/serum"
+                        },
+                        {
+                            "title": "Face Wash",
+                            "url": "/face-wash"
+                        },
+                        {
+                            "title": "Eye Cream",
+                            "url": "/eye-cream"
+                        },
+                        {
+                            "title": "Lip Balm",
+                            "url": "/lip-balm"
+                        },
+                        {
+                            "title": "Body Lotion ",
+                            "url": "/body-lotion"
+                        },
+                        {
+                            "title": "Body Wash",
+                            "url": "/body-wash"
+                        },
+                        {
+                            "title": " Body Scrub",
+                            "url": "/body-scrub"
+                        },
+                        {
+                            "title": "Hand Cream ",
+                            "url": "/hand-cream"
+                        }
+                    ]
+                },
+                {
+                    "title": "Baby Care",
+                    "url": "/baby-care"
+                },
+                {
+                    "title": "Masks",
+                    "url": "/mask"
+                },
+                {
+                    "title": "Haircare",
+                    "url": "/hair",
+                    "sub_sections": [
+                        {
+                            "title": "Shampoo",
+                            "url": "/shampoo"
+                        },
+                        {
+                            "title": "Conditioner",
+                            "url": "/hair-conditioner"
+                        },
+                        {
+                            "title": "Hair Cream",
+                            "url": "/hair-cream"
+                        },
+                        {
+                            "title": "Hair Oil",
+                            "url": "/hair-oil"
+                        },
+                        {
+                            "title": "Hair Gel",
+                            "url": "/hair-gel"
+                        },
+                        {
+                            "title": "Hair Color",
+                            "url": "/hair-colour"
+                        },
+                        {
+                            "title": "Hair Serum",
+                            "url": "/hair-serum"
+                        },
+                        {
+                            "title": "Hair Accessory",
+                            "url": "/hair-accessory"
+                        }
+                    ]
+                },
+                {
+                    "title": "Fragrances",
+                    "url": "/fragrance",
+                    "sub_sections": [
+                        {
+                            "title": "Perfume",
+                            "url": "/perfumes"
+                        },
+                        {
+                            "title": "Deodorant",
+                            "url": "/deodorant"
+                        },
+                        {
+                            "title": "Body Mist",
+                            "url": "/body-mist"
+                        }
+                    ]
+                },
+                {
+                    "title": "Appliances",
+                    "url": "/beauty-page-appliances",
+                    "sub_sections": [
+                        {
+                            "title": "Hair Straightener",
+                            "url": "/hair-straightener"
+                        },
+                        {
+                            "title": "Hair Dryer",
+                            "url": "/hair-dryer"
+                        },
+                        {
+                            "title": "Epilator",
+                            "url": "/epilator"
+                        }
+                    ]
+                },
+                {
+                    "title": "Men's Grooming",
+                    "url": "/grooming",
+                    "sub_sections": [
+                        {
+                            "title": "Trimmers",
+                            "url": "/trimmer"
+                        },
+                        {
+                            "title": "Beard Oil",
+                            "url": "/beard-oil"
+                        },
+                        {
+                            "title": "Hair Wax",
+                            "url": "/hair-wax"
+                        }
+                    ]
+                },
+                {
+                    "title": "Beauty Gift & Makeup Set",
+                    "url": "/beauty-gift-set",
+                    "sub_sections": [
+                        {
+                            "title": "Beauty Gift",
+                            "url": "/beauty-gift-set"
+                        },
+                        {
+                            "title": "Makeup Kit",
+                            "url": "/makeup-kit"
+                        }
+                    ]
+                },
+                {
+                    "title": "Premium Beauty",
+                    "url": "/beauty-page-premium"
+                },
+                {
+                    "title": "Wellness & Hygiene",
+                    "url": "personal-care?f=Categories%3AHair%20Supplements%2CHerbal%20Supplements%2CImmunity%20Boosters%2CMultivitamins%2CNutrition%20and%20Wellbeing%2CSexual%20Health%20Supplements%2CSkin%20Supplements%2CWeight%20Gain%20Supplements%2CWeight%20Loss%20Supplements"
+                },
+                {
+                    "title": "Top Brands",
+                    "url": "/personal-care",
+                    "sub_sections": [
+                        {
+                            "title": "Lakme",
+                            "url": "/lakme"
+                        },
+                        {
+                            "title": "Maybelline",
+                            "url": "/maybelline"
+                        },
+                        {
+                            "title": "LOreal",
+                            "url": "/loreal"
+                        },
+                        {
+                            "title": "Philips",
+                            "url": "/philips"
+                        },
+                        {
+                            "title": "Bath & Body Works",
+                            "url": "/bath-and-body-works"
+                        },
+                        {
+                            "title": "THE BODY SHOP",
+                            "url": "/the-body-shop"
+                        },
+                        {
+                            "title": "Biotique",
+                            "url": "/biotique"
+                        },
+                        {
+                            "title": "Mamaearth",
+                            "url": "/mamaearth"
+                        },
+                        {
+                            "title": "MCaffeine",
+                            "url": "/mcaffeine"
+                        },
+                        {
+                            "title": "Nivea",
+                            "url": "/nivea"
+                        },
+                        {
+                            "title": "Lotus Herbals",
+                            "url": "/lotus-herbals"
+                        },
+                        {
+                            "title": "LOreal Professionnel",
+                            "url": "/loreal-professionnel"
+                        },
+                        {
+                            "title": "KAMA AYURVEDA",
+                            "url": "/kama-ayurveda"
+                        },
+                        {
+                            "title": "M.A.C",
+                            "url": "/m.a.c"
+                        },
+                        {
+                            "title": "Forest Essentials",
+                            "url": "/forest-essentials"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "title": "Genz",
+            "url": "/shop/fwd-women",
+            "sub_sections": [
+                {
+                    "title": "Women's Western Wear",
+                    "url": "/fwdgenzcollection?f=Categories%3ACo-Ords%2CDresses%2CJackets%2CJeans%2CJumpsuit%2CShirts%2CShorts%2CSkirts%2CSweaters%2CSweatshirts%2CTops%2CTrack%20Pants%2CTrousers%2CTshirts%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_900.0_0.0%20TO%20900.0&storeContext=fwd",
+                    "sub_sections": [
+                        {
+                            "title": "Dresses Under \u20b9599",
+                            "url": "/fwdgenzcollection?f=Categories%3ADresses%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_600.0_0.0%20TO%20600.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Tops Under \u20b9399",
+                            "url": "/fwdgenzcollection?f=Categories%3ATops%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_400.0_0.0%20TO%20400.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Jeans Under \u20b9599",
+                            "url": "/fwdgenzcollection?f=Categories%3AJeans%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_600.0_0.0%20TO%20600.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Trousers Under \u20b9699",
+                            "url": "/fwdgenzcollection?f=Categories%3ATrousers%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_700.0_0.0%20TO%20700.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "T-shirts Under \u20b9299",
+                            "url": "/fwdgenzcollection?f=Categories%3ATshirts%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_300.0_0.0%20TO%20300.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Shirts Under \u20b9499",
+                            "url": "/fwdgenzcollection?f=Categories%3AShirts%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_500.0_0.0%20TO%20500.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Skirts Under \u20b9499",
+                            "url": "/fwdgenzcollection?f=Categories%3ASkirts%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_500.0_0.0%20TO%20500.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Shorts Under \u20b9699",
+                            "url": "/fwdgenzcollection?f=Categories%3AShorts%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_700.0_0.0%20TO%20700.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Co-ords Under \u20b9799",
+                            "url": "/fwdgenzcollection?f=Categories%3ACo-Ords%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_800.0_0.0%20TO%20800.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Jumpsuits Under \u20b9899",
+                            "url": "/fwdgenzcollection?f=Categories%3AJumpsuit%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_900.0_0.0%20TO%20900.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Track pants Under \u20b9699",
+                            "url": "/myntra?f=Categories%3ATrack%20Pants%3A%3AGender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_700.0_0.0%20TO%20700.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Jackets Under \u20b9899",
+                            "url": "/fwdgenzcollection?f=Categories%3AJackets%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_900.0_0.0%20TO%20900.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Sweatshirts Under \u20b9699",
+                            "url": "/fwdgenzcollection?f=Categories%3ASweatshirts%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_700.0_0.0%20TO%20700.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Sweaters Under \u20b9899",
+                            "url": "/fwdgenzcollection?f=Categories%3ASweaters%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_900.0_0.0%20TO%20900.0&storeContext=fwd"
+                        }
+                    ]
+                },
+                {
+                    "title": "Women's Ethnic Wear",
+                    "url": "/fwdgenzcollection?f=Categories%3AEthnic%20Dresses%2CKurta%20Sets%2CKurtas%2CKurtis%2CPalazzos%2CSarees%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd",
+                    "sub_sections": [
+                        {
+                            "title": "Kurtas Under \u20b9399",
+                            "url": "/fwdgenzcollection?f=Categories%3AKurtas%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_400.0_0.0%20TO%20400.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Kurtis Under \u20b9499",
+                            "url": "/fwdgenzcollection?f=Categories%3AKurtis%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_500.0_0.0%20TO%20500.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Kurta sets Under \u20b9499",
+                            "url": "/myntra?f=Categories%3AKurta%20Sets%3A%3AGender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_500.0_0.0%20TO%20500.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Ethnic Dresses Under \u20b9999",
+                            "url": "/myntra?f=Categories%3AEthnic%20Dresses%3A%3AGender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Palazzos Under \u20b9799",
+                            "url": "/myntra?f=Categories%3APalazzos%3A%3AGender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_800.0_0.0%20TO%20800.0&storeContext=fwd"
+                        }
+                    ]
+                },
+                {
+                    "title": "Lingerie & Loungewear",
+                    "url": "/myntra?f=Categories%3ABra%2CBriefs%2CLounge%20Pants%2CNight%20suits%2CNightdress%3A%3AGender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd",
+                    "sub_sections": [
+                        {
+                            "title": "Bras Under \u20b9399",
+                            "url": "/fwdgenzcollection?f=Categories%3ABra&rf=Price%3A0.0_400.0_0.0%20TO%20400.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Night suits Under \u20b9799",
+                            "url": "/myntra?f=Categories%3ANight%20suits%3A%3AGender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_800.0_0.0%20TO%20800.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Nightdresses Under \u20b9999",
+                            "url": "/myntra?f=Categories%3ANightdress%3A%3AGender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Lounge pants Under \u20b9999",
+                            "url": "/myntra?f=Categories%3ALounge%20Pants%3A%3AGender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Briefs Under \u20b9599",
+                            "url": "/myntra?f=Categories%3ABriefs%3A%3AGender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_600.0_0.0%20TO%20600.0&storeContext=fwd"
+                        }
+                    ]
+                },
+                {
+                    "title": "Men's Casual Wear",
+                    "url": "/fwdgenzcollection?f=Categories%3ACo-Ords%2CJackets%2CJeans%2CShirts%2CShorts%2CSweaters%2CSweatshirts%2CTrack%20Pants%2CTrousers%2CTshirts%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_900.0_0.0%20TO%20900.0&storeContext=fwd",
+                    "sub_sections": [
+                        {
+                            "title": "T-shirts Under \u20b9299",
+                            "url": "/fwdgenzcollection?f=Categories%3ATshirts%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_300.0_0.0%20TO%20300.0"
+                        },
+                        {
+                            "title": "Shirts Under \u20b9499",
+                            "url": "/fwdgenzcollection?f=Categories%3AShirts%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_500.0_0.0%20TO%20500.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Jeans Under \u20b9599",
+                            "url": "/fwdgenzcollection?f=Categories%3AJeans%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_600.0_0.0%20TO%20600.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Trousers Under \u20b9699",
+                            "url": "/fwdgenzcollection?f=Categories%3ATrousers%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_700.0_0.0%20TO%20700.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Shorts Under \u20b9599",
+                            "url": "/fwdgenzcollection?f=Categories%3AShorts%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_600.0_0.0%20TO%20600.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Track pants Under \u20b9699",
+                            "url": "/fwdgenzcollection?f=Categories%3ATrack%20Pants%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_700.0_0.0%20TO%20700.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Jackets Under \u20b9899",
+                            "url": "/myntra?f=Categories%3AJackets%3A%3AGender%3Amen%2Cmen%20women%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_900.0_0.0%20TO%20900.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Sweatshirts Under \u20b9699",
+                            "url": "/fwdgenzcollection?f=Categories%3ASweatshirts%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_700.0_0.0%20TO%20700.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Sweaters Under \u20b9999",
+                            "url": "/fwdgenzcollection?f=Categories%3ASweaters%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Co-ords Under \u20b9999",
+                            "url": "/myntra?f=Categories%3ACo-Ords%3A%3AGender%3Amen%2Cmen%20women%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd"
+                        }
+                    ]
+                },
+                {
+                    "title": "Men's Occassion Wear",
+                    "url": "/myntra?f=Categories%3AKurta%20Sets%2CKurtas%3A%3AGender%3Amen%2Cmen%20women%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd",
+                    "sub_sections": [
+                        {
+                            "title": "Kurtas Under \u20b9799",
+                            "url": "/myntra?f=Categories%3AKurtas%3A%3AGender%3Amen%2Cmen%20women%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_800.0_0.0%20TO%20800.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Kurta Sets Under \u20b9999",
+                            "url": "/myntra?f=Categories%3AKurta%20Sets%3A%3AGender%3Amen%2Cmen%20women%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd"
+                        }
+                    ]
+                },
+                {
+                    "title": "Women's Footwear",
+                    "url": "/fwdgenzcollection?f=Categories%3ABallerinas%2CBoots%2CCasual%20Shoes%2CFlats%2CFlip%20Flops%2CHeels%2CSports%20Shoes%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd",
+                    "sub_sections": [
+                        {
+                            "title": "Heels Under \u20b9599",
+                            "url": "/fwdgenzcollection?f=Categories%3AHeels%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_600.0_0.0%20TO%20600.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Flats Under \u20b9499",
+                            "url": "/fwdgenzcollection?f=Categories%3AFlats%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_500.0_0.0%20TO%20500.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Casual shoes Under \u20b9699",
+                            "url": "/myntra?f=Categories%3ACasual%20Shoes%3A%3AGender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_700.0_0.0%20TO%20700.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Sports shoes Under \u20b9999",
+                            "url": "/myntra?f=Categories%3ASports%20Shoes%3A%3AGender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Flip flops Under \u20b9799",
+                            "url": "/fwdgenzcollection?f=Categories%3AFlip%20Flops%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_800.0_0.0%20TO%20800.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Boots Under \u20b9999",
+                            "url": "/myntra?f=Categories%3ABoots%3A%3AGender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Ballerinas Under \u20b9799",
+                            "url": "/myntra?f=Categories%3ABallerinas%3A%3AGender%3Amen%20women%2Cwomen%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_800.0_0.0%20TO%20800.0&storeContext=fwd"
+                        }
+                    ]
+                },
+                {
+                    "title": "Men's Footwear",
+                    "url": "/fwdgenzcollection?f=Categories%3ABallerinas%2CBoots%2CCasual%20Shoes%2CFlats%2CFlip%20Flops%2CFormal%20Shoes%2CHeels%2CSandals%2CSports%20Shoes%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd",
+                    "sub_sections": [
+                        {
+                            "title": "Casual shoes Under \u20b9799",
+                            "url": "/fwdgenzcollection?f=Categories%3ACasual%20Shoes%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_800.0_0.0%20TO%20800.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Sports shoes Under \u20b9999",
+                            "url": "/fwdgenzcollection?f=Categories%3ASports%20Shoes%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Formal shoes Under \u20b9999",
+                            "url": "/myntra?f=Categories%3AFormal%20Shoes%3A%3AGender%3Amen%2Cmen%20women%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Sandals Under \u20b9799",
+                            "url": "/myntra?f=Categories%3ASandals%3A%3AGender%3Amen%2Cmen%20women%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_800.0_0.0%20TO%20800.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Flip flops Under \u20b9499",
+                            "url": "/fwdgenzcollection?f=Categories%3AFlip%20Flops%3A%3AGender%3Amen%2Cmen%20women&rf=Price%3A0.0_500.0_0.0%20TO%20500.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Boots Under \u20b9999",
+                            "url": "/myntra?f=Categories%3ABoots%3A%3AGender%3Amen%2Cmen%20women%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd"
+                        }
+                    ]
+                },
+                {
+                    "title": "Beauty & Grooming",
+                    "url": "/myntra?f=Categories%3ABath%20and%20Body%20Combo%2CBath%20and%20Body%20Gift%20Set%2CFragrance%20Combo%2CFragrance%20Gift%20Set%2CHair%20Accessory%2CHair%20Colour%2CHair%20Gels%20and%20Wax%2CHair%20Masks%2CHair%20Oil%2CHair%20Serum%2CHair%20Spray%2CMakeup%20Kit%2CMakeup%20Pouch%2CMakeup%20Remover%2CSkin%20Care%20Combo%2CSkin%20Care%20Gift%20Set%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd",
+                    "sub_sections": [
+                        {
+                            "title": "Skincare Under \u20b9299",
+                            "url": "/skincare?f=Quick%20Filters%3AHot%20Trends&rf=Price%3A0.0_300.0_0.0%20TO%20300.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Haircare Under \u20b9399",
+                            "url": "/hair?f=Quick%20Filters%3AHot%20Trends&rf=Price%3A0.0_400.0_0.0%20TO%20400.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Bath & Body Under \u20b9399",
+                            "url": "/bath-and-body?f=Quick%20Filters%3AHot%20Trends&rf=Price%3A0.0_400.0_0.0%20TO%20400.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "MakeUp Under \u20b9299",
+                            "url": "/makeup?f=Quick%20Filters%3AHot%20Trends&rf=Price%3A0.0_300.0_0.0%20TO%20300.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Fragrances Under \u20b9399",
+                            "url": "/fragrances?f=Quick%20Filters%3AHot%20Trends&rf=Price%3A0.0_400.0_0.0%20TO%20400.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Appliances Under \u20b9999",
+                            "url": "/appliances?f=Quick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd"
+                        }
+                    ]
+                },
+                {
+                    "title": "Accessories",
+                    "url": "/fwdgenzcollection?f=Categories%3ABackpacks%2CBelts%2CCaps%2CClutches%2CHandbags%2CHead%20Jewellery%2CJewellery%20Set%2CSunglasses%2CWallets&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd",
+                    "sub_sections": [
+                        {
+                            "title": "Jewellery Under \u20b9299",
+                            "url": "/fwdgenzcollection?f=Categories%3AAnklet%2CBangle%2CBracelet%2CEarrings%2CJewellery%20Set%2CNecklace%20and%20Chains%2CRing%3A%3AGender%3Amen%20women%2Cwomen&rf=Price%3A0.0_300.0_0.0%20TO%20300.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Handbags Under \u20b9499",
+                            "url": "/fwdgenzcollection?f=Categories%3AHandbags&rf=Price%3A0.0_500.0_0.0%20TO%20500.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Clutches Under \u20b9999",
+                            "url": "https://www.myntra.com/myntra?f=Categories%3AClutches%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_1000.0_0.0%20TO%201000.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Backpacks Under \u20b9699",
+                            "url": "/fwdgenzcollection?f=Categories%3ABackpacks&rf=Price%3A0.0_700.0_0.0%20TO%20700.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Wallets Under \u20b9499",
+                            "url": "/fwdgenzcollection?f=Categories%3AWallets&rf=Price%3A0.0_500.0_0.0%20TO%20500.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Sunglasses Under \u20b9699",
+                            "url": "/fwdgenzcollection?f=Categories%3ASunglasses&rf=Price%3A0.0_700.0_0.0%20TO%20700.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Belts Under \u20b9799",
+                            "url": "/myntra?f=Categories%3ABelts%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_800.0_0.0%20TO%20800.0&storeContext=fwd"
+                        },
+                        {
+                            "title": "Caps Under \u20b9899",
+                            "url": "/myntra?f=Categories%3ACaps%3A%3AQuick%20Filters%3AHot%20Trends&rf=Price%3A0.0_900.0_0.0%20TO%20900.0&storeContext=fwd"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "sections_images": [
+        {
+            "url": "https://assets.myntassets.com/w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2026/MAY/5/V1gbkXTS_6ff20a34fa064437a836da2793064700.jpg",
+            "description": "Section Banner"
+        },
+        {
+            "url": "https://assets.myntassets.com/w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2022/5/31/4031994d-9092-4aa7-aea1-f52f2ae5194f1654006594976-Activewear_DK.jpg",
+            "description": "Section Banner"
+        },
+        {
+            "url": "https://assets.myntassets.com/w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2026/MAY/6/lInVWPe1_e389ef50f0fd4c94ac97bfbb8bb398dc.png",
+            "description": "Section Banner"
+        },
+        {
+            "url": "https://assets.myntassets.com/w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2022/7/25/179e278f-77ee-44c2-bf39-9f00b0cd08e01658752429301-Handbags_Desk.jpg",
+            "description": "Section Banner"
+        },
+        {
+            "url": "https://assets.myntassets.com/w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2022/7/25/9be788ff-39a4-4214-99d0-fc97505aae5a1658752545685-USPA_Desk_Banner.jpg",
+            "description": "Section Banner"
+        },
+        {
+            "url": "https://assets.myntassets.com/w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2025/AUGUST/25/0pfZkpSF_60a17fdbda0a4622b8bd1f79585836c0.png",
+            "description": "Section Banner"
+        },
+        {
+            "url": "https://assets.myntassets.com/w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2022/5/31/4031994d-9092-4aa7-aea1-f52f2ae5194f1654006594976-Activewear_DK.jpg",
+            "description": "Section Banner"
+        },
+        {
+            "url": "https://assets.myntassets.com/w_980,c_limit,fl_progressive,dpr_2.0/assets/images/2026/MAY/6/lInVWPe1_e389ef50f0fd4c94ac97bfbb8bb398dc.png",
+            "description": "Section Banner"
+        }
+    ]
+}

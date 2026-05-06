@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, Route, Routes, useParams } from "react-router-dom";
 import "./App.css";
 
@@ -10,52 +10,95 @@ function resolveMediaUrl(url) {
   return `${API_BASE_URL}${url}`;
 }
 
-function HomePage({ cartItems }) {
-  const [products, setProducts] = useState([]);
-  const [categories, setCategories] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState("");
+function getCategoryPath(category) {
+  if (category?.slug) return `/categories/${category.slug}`;
+  return "#";
+}
 
-  const categoryMap = useMemo(() => {
-    const map = {};
-    categories.forEach((category) => {
-      map[category.id] = category.name;
-    });
-    return map;
-  }, [categories]);
+function CategoryTreeNavbar({ categories }) {
+  return (
+    <header className="top-nav-shell">
+      <div className="top-nav-inner">
+        <Link to="/" className="brand-link">
+          Trendify
+        </Link>
+        <nav className="top-nav">
+          {categories.map((root) => (
+            <div key={root.id} className="nav-root-item">
+              <Link to={getCategoryPath(root)} className="nav-root-link">
+                {root.name}
+              </Link>
+              {root.children?.length ? (
+                <div className="mega-menu">
+                  {root.children.map((group) => (
+                    <div className="mega-col" key={group.id}>
+                      <Link to={getCategoryPath(group)} className="mega-col-title">
+                        {group.name}
+                      </Link>
+                      {group.children?.length ? (
+                        <ul className="mega-sub-list">
+                          {group.children.map((leaf) => (
+                            <li key={leaf.id}>
+                              <Link to={getCategoryPath(leaf)}>{leaf.name}</Link>
+                            </li>
+                          ))}
+                        </ul>
+                      ) : null}
+                    </div>
+                  ))}
+                </div>
+              ) : null}
+            </div>
+          ))}
+        </nav>
+      </div>
+    </header>
+  );
+}
 
-  useEffect(() => {
-    async function fetchData() {
-      try {
-        setLoading(true);
-        setError("");
+function SubcategoryCard({ node }) {
+  return (
+    <Link to={getCategoryPath(node)} className="subcategory-card">
+      <div className="subcategory-image-placeholder">Image</div>
+      <h3>{node.name}</h3>
+      {node.children?.length ? (
+        <p>{node.children.length} sub-categories</p>
+      ) : (
+        <p>Explore category</p>
+      )}
+    </Link>
+  );
+}
 
-        const [productsRes, categoriesRes] = await Promise.all([
-          fetch(`${API_BASE_URL}/api/products/`),
-          fetch(`${API_BASE_URL}/api/categories/`),
-        ]);
+function CategorySection({ category }) {
+  return (
+    <section className="carousel-section">
+      <div className="carousel-header">
+        <h2>{category.name}</h2>
+        <Link to={getCategoryPath(category)}>View all</Link>
+      </div>
+      <div className="subcategory-carousel" role="region" aria-label={category.name}>
+        {(category.children || []).map((child) => (
+          <SubcategoryCard key={child.id} node={child} />
+        ))}
+      </div>
+    </section>
+  );
+}
 
-        if (!productsRes.ok || !categoriesRes.ok) {
-          throw new Error("Failed to fetch products.");
-        }
+function findCategoryBySlug(nodes, slug) {
+  for (const node of nodes) {
+    if (node.slug === slug) return node;
+    const match = findCategoryBySlug(node.children || [], slug);
+    if (match) return match;
+  }
+  return null;
+}
 
-        const productsData = await productsRes.json();
-        const categoriesData = await categoriesRes.json();
-
-        setProducts(productsData.results || []);
-        setCategories(categoriesData.results || []);
-      } catch (err) {
-        setError(err.message || "Something went wrong.");
-      } finally {
-        setLoading(false);
-      }
-    }
-
-    fetchData();
-  }, []);
+function HomePage({ cartItems, categories, loading, error }) {
 
   if (loading) {
-    return <main className="container">Loading products...</main>;
+    return <main className="container">Loading categories...</main>;
   }
 
   if (error) {
@@ -66,39 +109,41 @@ function HomePage({ cartItems }) {
     <main className="container">
       <header className="hero">
         <h1>Trendify</h1>
-        <p>Discover our latest styles and best-selling products.</p>
+        <p>Browse all categories and sub-categories.</p>
         <p className="cart-summary">Cart items: {cartItems.length}</p>
       </header>
 
-      <section className="product-grid">
-        {products.map((product) => {
-          const imageUrl = product.images?.[0]?.image || "";
-          return (
-            <article className="product-card" key={product.id}>
-              <Link to={`/products/${product.id}`} className="product-link">
-                {imageUrl ? (
-                  <img
-                    src={resolveMediaUrl(imageUrl)}
-                    alt={product.name}
-                    className="product-image"
-                  />
-                ) : (
-                  <div className="product-image placeholder">No Image</div>
-                )}
-                <h2>{product.name}</h2>
-                <p className="category">
-                  {categoryMap[product.category] || "Uncategorized"}
-                </p>
-                <p className="description">{product.description}</p>
-                <div className="product-meta">
-                  <span className="price">${product.price}</span>
-                  <span className="stock">{product.stock} in stock</span>
-                </div>
-              </Link>
-            </article>
-          );
-        })}
-      </section>
+      {categories.map((category) => (
+        <CategorySection key={category.id} category={category} />
+      ))}
+    </main>
+  );
+}
+
+function CategoryDetailPage({ categories, loading, error }) {
+  const { categorySlug } = useParams();
+
+  if (loading) return <main className="container">Loading category...</main>;
+  if (error) return <main className="container error">{error}</main>;
+
+  const category = findCategoryBySlug(categories, categorySlug);
+  if (!category) return <main className="container error">Category not found.</main>;
+
+  return (
+    <main className="container">
+      <Link to="/" className="back-link">
+        ← Back to home
+      </Link>
+      <header className="hero">
+        <h1>{category.name}</h1>
+        <p>Browse sub-categories.</p>
+      </header>
+
+      {category.children?.length ? (
+        <CategorySection category={category} />
+      ) : (
+        <div className="empty-state">No sub-categories available.</div>
+      )}
     </main>
   );
 }
@@ -125,8 +170,8 @@ function ProductDetailPage({ onAddToCart, cartItems }) {
 
         const categoriesRes = await fetch(`${API_BASE_URL}/api/categories/`);
         if (categoriesRes.ok) {
-          const categoriesData = await categoriesRes.json();
-          const match = (categoriesData.results || []).find(
+        const categoriesData = await categoriesRes.json();
+        const match = (categoriesData.results || []).find(
             (category) => category.id === productData.category
           );
           setCategoryName(match?.name || "Uncategorized");
@@ -202,24 +247,73 @@ function App() {
     localStorage.setItem("trendify_cart", JSON.stringify(cartItems));
   }, [cartItems]);
 
+  const [navCategories, setNavCategories] = useState([]);
+  const [categoriesLoading, setCategoriesLoading] = useState(true);
+  const [categoriesError, setCategoriesError] = useState("");
+
+  useEffect(() => {
+    async function fetchNavCategories() {
+      try {
+        setCategoriesLoading(true);
+        setCategoriesError("");
+        const res = await fetch(`${API_BASE_URL}/api/categories/tree/`);
+        if (!res.ok) {
+          throw new Error("Failed to fetch category tree");
+        }
+        const data = await res.json();
+        setNavCategories(Array.isArray(data) ? data : data.results || []);
+      } catch (err) {
+        setCategoriesError(err.message || "Failed to load categories.");
+        setNavCategories([]);
+      } finally {
+        setCategoriesLoading(false);
+      }
+    }
+
+    fetchNavCategories();
+  }, []);
+
   function handleAddToCart(product) {
     setCartItems((prev) => [...prev, { id: product.id, name: product.name, price: product.price }]);
   }
 
   return (
-    <Routes>
-      <Route path="/" element={<HomePage cartItems={cartItems} />} />
-      <Route
-        path="/products/:productId"
-        element={
-          <ProductDetailPage
-            onAddToCart={handleAddToCart}
-            cartItems={cartItems}
-          />
-        }
-      />
-      <Route path="*" element={<main className="container">Page not found.</main>} />
-    </Routes>
+    <>
+      <CategoryTreeNavbar categories={navCategories} />
+      <Routes>
+        <Route
+          path="/"
+          element={
+            <HomePage
+              cartItems={cartItems}
+              categories={navCategories}
+              loading={categoriesLoading}
+              error={categoriesError}
+            />
+          }
+        />
+        <Route
+          path="/categories/:categorySlug"
+          element={
+            <CategoryDetailPage
+              categories={navCategories}
+              loading={categoriesLoading}
+              error={categoriesError}
+            />
+          }
+        />
+        <Route
+          path="/products/:productId"
+          element={
+            <ProductDetailPage
+              onAddToCart={handleAddToCart}
+              cartItems={cartItems}
+            />
+          }
+        />
+        <Route path="*" element={<main className="container">Page not found.</main>} />
+      </Routes>
+    </>
   );
 }
 

@@ -69,18 +69,47 @@ class Command(BaseCommand):
             self.stdout.write(self.style.SUCCESS(f"Profile image added: {user.username}"))
 
         categories_seed = [
-            {"name": "Men", "slug": "men", "description": "Menswear collection"},
-            {"name": "Women", "slug": "women", "description": "Womenswear collection"},
-            {"name": "Accessories", "slug": "accessories", "description": "Style add-ons"},
+            {
+                "name": "Men",
+                "slug": "men",
+                "description": "Menswear collection",
+                "parent_slug": None,
+            },
+            {
+                "name": "Top-wear",
+                "slug": "top-wear",
+                "description": "Upper body apparel for men",
+                "parent_slug": "men",
+            },
+            {
+                "name": "Shirt",
+                "slug": "shirt",
+                "description": "Shirts under men's top-wear",
+                "parent_slug": "top-wear",
+            },
+            {
+                "name": "Women",
+                "slug": "women",
+                "description": "Womenswear collection",
+                "parent_slug": None,
+            },
+            {
+                "name": "Accessories",
+                "slug": "accessories",
+                "description": "Style add-ons",
+                "parent_slug": None,
+            },
         ]
 
         categories = {}
         for payload in categories_seed:
+            parent = categories.get(payload["parent_slug"])
             category, created = Category.objects.update_or_create(
                 slug=payload["slug"],
                 defaults={
                     "name": payload["name"],
                     "description": payload["description"],
+                    "parent": parent,
                 },
             )
             categories[payload["slug"]] = category
@@ -92,7 +121,7 @@ class Command(BaseCommand):
 
         products_seed = [
             {
-                "category_slug": "men",
+                "category_slug": "shirt",
                 "name": "Black Hoodie",
                 "slug": "black-hoodie",
                 "description": "Fleece-lined everyday hoodie",
@@ -119,7 +148,7 @@ class Command(BaseCommand):
                 "status": Product.ProductStatus.ACTIVE,
             },
             {
-                "category_slug": "men",
+                "category_slug": "top-wear",
                 "name": "Street Joggers",
                 "slug": "street-joggers",
                 "description": "Soft cotton joggers with tapered fit",

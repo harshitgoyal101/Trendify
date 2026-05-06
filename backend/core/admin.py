@@ -4,8 +4,9 @@ from .models import Category, Order, OrderItem, Product, ProductImage, Review, U
 
 @admin.register(Category)
 class CategoryAdmin(admin.ModelAdmin):
-    list_display = ("id", "name", "slug", "created_at")
-    search_fields = ("name", "slug")
+    list_display = ("id", "name", "slug", "parent", "source_url", "created_at")
+    list_filter = ("parent",)
+    search_fields = ("name", "slug", "source_url", "parent__name")
     prepopulated_fields = {"slug": ("name",)}
 
 

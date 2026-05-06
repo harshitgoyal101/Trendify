@@ -1,8 +1,11 @@
 from rest_framework import permissions, viewsets
+from rest_framework.decorators import action
+from rest_framework.response import Response
 
 from .models import Category, Order, OrderItem, Product, ProductImage, Review, UserProfile
 from .serializers import (
     CategorySerializer,
+    CategoryTreeSerializer,
     OrderItemSerializer,
     OrderSerializer,
     ProductSerializer,
@@ -13,13 +16,23 @@ from .serializers import (
 
 
 class CategoryViewSet(viewsets.ModelViewSet):
-    queryset = Category.objects.all()
+    queryset = Category.objects.select_related("parent").prefetch_related("sub_categories")
     serializer_class = CategorySerializer
     permission_classes = [permissions.IsAuthenticatedOrReadOnly]
     filterset_fields = ["name", "slug"]
     search_fields = ["name", "slug", "description"]
     ordering_fields = ["name", "created_at"]
     ordering = ["name"]
+
+    @action(detail=False, methods=["get"], url_path="tree")
+    def tree(self, request):
+        roots = (
+            self.get_queryset()
+            .filter(parent__isnull=True)
+            .order_by("name")
+        )
+        serializer = CategoryTreeSerializer(roots, many=True)
+        return Response(serializer.data)
 
 
 class ProductViewSet(viewsets.ModelViewSet):

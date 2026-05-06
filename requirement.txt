@@ -1,0 +1,10 @@
+django>=6.0,<6.1
+djangorestframework>=3.15,<3.16
+django-filter>=24.2,<25
+django-cors-headers>=4.4,<5
+djangorestframework-simplejwt>=5.3,<6
+python-dotenv>=1.0,<2
+psycopg2>=2.9.9,<3
+faker>=30,<31
+pillow>=10,<11
+beautifulsoup4>=4.12,<5
