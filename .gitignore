@@ -15,6 +15,7 @@ env/
 # Django static/media build artifacts
 staticfiles/
 media/
+downloaded_images/
 
 # Environment files
 .env

@@ -15,6 +15,7 @@ class Category(TimeStampedModel):
     slug = models.SlugField(max_length=140, unique=True)
     description = models.TextField(blank=True)
     source_url = models.TextField(blank=True)
+    image_url = models.TextField(blank=True)
     parent = models.ForeignKey(
         "self",
         on_delete=models.CASCADE,

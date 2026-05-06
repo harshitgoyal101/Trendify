@@ -17,7 +17,16 @@ class CategoryTreeSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Category
-        fields = ("id", "name", "slug", "description", "source_url", "parent", "children")
+        fields = (
+            "id",
+            "name",
+            "slug",
+            "description",
+            "source_url",
+            "image_url",
+            "parent",
+            "children",
+        )
 
     def get_children(self, obj):
         children = obj.sub_categories.all().order_by("name")

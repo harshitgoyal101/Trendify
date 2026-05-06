@@ -7,7 +7,8 @@ const API_BASE_URL = "http://127.0.0.1:8000";
 function resolveMediaUrl(url) {
   if (!url) return "";
   if (url.startsWith("http://") || url.startsWith("https://")) return url;
-  return `${API_BASE_URL}${url}`;
+  const normalized = url.startsWith("/") ? url : `/${url}`;
+  return `${API_BASE_URL}${normalized}`;
 }
 
 function getCategoryPath(category) {
@@ -57,9 +58,14 @@ function CategoryTreeNavbar({ categories }) {
 }
 
 function SubcategoryCard({ node }) {
+  const imageUrl = node?.image_url || "";
   return (
     <Link to={getCategoryPath(node)} className="subcategory-card">
-      <div className="subcategory-image-placeholder">Image</div>
+      {imageUrl ? (
+        <img src={resolveMediaUrl(imageUrl)} alt={node.name} className="subcategory-image" />
+      ) : (
+        <div className="subcategory-image-placeholder">Image</div>
+      )}
       <h3>{node.name}</h3>
       {node.children?.length ? (
         <p>{node.children.length} sub-categories</p>

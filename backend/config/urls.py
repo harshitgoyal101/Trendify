@@ -29,3 +29,7 @@ urlpatterns = [
 
 if settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+    urlpatterns += static(
+        "/downloaded_images/",
+        document_root=settings.BASE_DIR.parent / "downloaded_images",
+    )
